@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T09:57:20.311924+00:00",
+  "updated_at": "2026-12-02T16:49:35.167370+00:00",
   "events": [
     {
       "id": "23f1f4f47b7390cb",
@@ -5284,8 +5284,8 @@
           "source": "公開経済カレンダー（補助）"
         }
       ],
-      "rate_signal": "pending",
-      "rate_signal_label": "発表待ち"
+      "rate_signal": "missing",
+      "rate_signal_label": "結果未取得"
     },
     {
       "id": "c9d8fa680f946b1b",
@@ -6300,7 +6300,7 @@
     }
   ],
   "errors": [
-    "TradingEconomics: 410 Client Error: Gone for url: https://api.tradingeconomics.com/calendar/country/united%20states/2026-06-04/2027-01-15?c=guest%3Aguest&f=json"
+    "TradingEconomics: 410 Client Error: Gone for url: https://api.tradingeconomics.com/calendar/country/united%20states/2026-06-05/2027-01-16?c=guest%3Aguest&f=json"
   ],
   "data_sources": {
     "schedule": [
