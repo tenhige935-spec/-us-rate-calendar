@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T10:40:11.839164+00:00",
+  "updated_at": "2026-12-05T02:55:20.713037+00:00",
   "events": [
     {
       "id": "23f1f4f47b7390cb",
@@ -4705,7 +4705,7 @@
           "unit": "K",
           "previous": "-911K",
           "forecast": "58K",
-          "actual": "60K",
+          "actual": "3K",
           "actual_first_seen": "29K",
           "source": "BLS公式API"
         },
@@ -4714,7 +4714,7 @@
           "unit": "%",
           "previous": "0.10%",
           "forecast": "0.30%",
-          "actual": "0.26%",
+          "actual": "0.32%",
           "actual_first_seen": "0.13%",
           "source": "BLS公式API"
         },
@@ -5005,7 +5005,7 @@
           "unit": "K",
           "previous": "-911K",
           "forecast": "58K",
-          "actual": "165K",
+          "actual": "144K",
           "actual_first_seen": "165K",
           "source": "BLS公式API"
         },
@@ -5305,31 +5305,31 @@
           "unit": "K",
           "previous": "-911K",
           "forecast": "58K",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
+          "actual": "-6K",
+          "actual_first_seen": "-6K",
+          "source": "BLS公式API"
         },
         {
           "label": "平均時給 前月比",
           "unit": "%",
           "previous": "0.10%",
           "forecast": "0.30%",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
+          "actual": "0.21%",
+          "actual_first_seen": "0.21%",
+          "source": "BLS公式API"
         },
         {
           "label": "失業率",
           "unit": "%",
           "previous": "4.10%",
           "forecast": "4.10%",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
+          "actual": "4.0%",
+          "actual_first_seen": "4.0%",
+          "source": "BLS公式API"
         }
       ],
-      "rate_signal": "pending",
-      "rate_signal_label": "発表待ち"
+      "rate_signal": "down",
+      "rate_signal_label": "金利低下方向"
     },
     {
       "id": "da9687cf9b6df0c9",
