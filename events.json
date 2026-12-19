@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T00:33:14.200667+00:00",
+  "updated_at": "2026-12-19T23:53:48.564929+00:00",
   "events": [
     {
       "id": "23f1f4f47b7390cb",
@@ -6300,7 +6300,7 @@
     }
   ],
   "errors": [
-    "TradingEconomics: 410 Client Error: Gone for url: https://api.tradingeconomics.com/calendar/country/united%20states/2026-06-21/2027-02-01?c=guest%3Aguest&f=json"
+    "TradingEconomics: 410 Client Error: Gone for url: https://api.tradingeconomics.com/calendar/country/united%20states/2026-06-22/2027-02-02?c=guest%3Aguest&f=json"
   ],
   "data_sources": {
     "schedule": [
