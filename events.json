@@ -1,32 +1,6 @@
 {
-  "updated_at": "2026-12-28T01:13:13.179809+00:00",
+  "updated_at": "2026-12-29T03:43:24.665657+00:00",
   "events": [
-    {
-      "id": "23f1f4f47b7390cb",
-      "name": "JOLTS 求人件数",
-      "date": "2025-01-08",
-      "time": "00:00",
-      "importance": 3,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "求人件数が予想より多い",
-      "down": "求人件数が予想より少ない",
-      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
-      "metrics": [
-        {
-          "label": "JOLTS求人件数",
-          "unit": "M",
-          "previous": "7.36M",
-          "forecast": "7.39M",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
     {
       "id": "6b302166b726e858",
       "name": "マイナーSQ",
@@ -39,136 +13,6 @@
       "up": "先物・オプションの清算に伴う買い需要が強く出る",
       "down": "清算に伴う売り需要やポジション解消が強く出る",
       "impact": "方向性を決めるイベントというより、寄り付き前後の需給・裁定取引で日経平均や大型株の値動きが大きくなることがある。",
-      "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "b37f75a8f3231c38",
-      "name": "米雇用統計",
-      "date": "2025-01-10",
-      "time": "22:30",
-      "importance": 5,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "雇用者数・平均時給が強く、失業率が低下",
-      "down": "雇用・賃金が鈍化し、失業率が上昇",
-      "impact": "平均時給の上振れは長期金利上昇要因。",
-      "metrics": [
-        {
-          "label": "非農業部門雇用者数",
-          "unit": "K",
-          "previous": "134K",
-          "forecast": "58K",
-          "actual": "237K",
-          "actual_first_seen": "237K",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "平均時給 前月比",
-          "unit": "%",
-          "previous": "0.39%",
-          "forecast": "0.30%",
-          "actual": "0.25%",
-          "actual_first_seen": "0.25%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "失業率",
-          "unit": "%",
-          "previous": "4.2%",
-          "forecast": "4.10%",
-          "actual": "4.1%",
-          "actual_first_seen": "4.1%",
-          "source": "BLS公式API"
-        }
-      ],
-      "rate_signal": "neutral",
-      "rate_signal_label": "中立・まちまち"
-    },
-    {
-      "id": "92fb5e8c4c8691cb",
-      "name": "米PPI",
-      "date": "2025-01-14",
-      "time": "22:30",
-      "importance": 4,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "PPI・コアPPIが予想を上回る",
-      "down": "PPIが予想を下回る",
-      "impact": "CPI/PCEに先行して金利が反応することがある。",
-      "metrics": [
-        {
-          "label": "PPI 前月比",
-          "unit": "%",
-          "previous": "0.10%",
-          "forecast": "0.30%",
-          "actual": "0.41%",
-          "actual_first_seen": "0.41%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "コアPPI 前月比",
-          "unit": "%",
-          "previous": "0.20%",
-          "forecast": "0.30%",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
-      "rate_signal": "up",
-      "rate_signal_label": "金利上昇警戒"
-    },
-    {
-      "id": "cc39f7411dac25b5",
-      "name": "米CPI・コアCPI",
-      "date": "2025-01-15",
-      "time": "22:30",
-      "importance": 5,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "特にコアCPI前月比が予想を上回る",
-      "down": "コアCPIが予想を下回る",
-      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
-      "metrics": [
-        {
-          "label": "コアCPI 前月比",
-          "unit": "%",
-          "previous": "0.29%",
-          "forecast": "0.20%",
-          "actual": "0.19%",
-          "actual_first_seen": "0.19%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "CPI 前月比",
-          "unit": "%",
-          "previous": "0.28%",
-          "forecast": "0.20%",
-          "actual": "0.34%",
-          "actual_first_seen": "0.34%",
-          "source": "BLS公式API"
-        }
-      ],
-      "rate_signal": "neutral",
-      "rate_signal_label": "中立・まちまち"
-    },
-    {
-      "id": "bf845469917fb32a",
-      "name": "輸出入物価指数",
-      "date": "2025-01-16",
-      "time": "22:30",
-      "importance": 3,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "強い結果は金利上昇要因",
-      "down": "弱い結果は金利低下要因",
-      "impact": "米長期金利の変化を確認。",
       "metrics": [],
       "rate_signal": "missing",
       "rate_signal_label": "結果未取得"
@@ -191,162 +35,6 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
-      "id": "86c02843a46cfb17",
-      "name": "JOLTS 求人件数",
-      "date": "2025-02-05",
-      "time": "00:00",
-      "importance": 3,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "求人件数が予想より多い",
-      "down": "求人件数が予想より少ない",
-      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
-      "metrics": [
-        {
-          "label": "JOLTS求人件数",
-          "unit": "M",
-          "previous": "7.36M",
-          "forecast": "7.39M",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "5d83ee08b3867c2a",
-      "name": "生産性・単位労働コスト",
-      "date": "2025-02-06",
-      "time": "22:30",
-      "importance": 3,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "強い結果は金利上昇要因",
-      "down": "弱い結果は金利低下要因",
-      "impact": "米長期金利の変化を確認。",
-      "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "05e8e993d02f06b7",
-      "name": "米雇用統計",
-      "date": "2025-02-07",
-      "time": "22:30",
-      "importance": 5,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "雇用者数・平均時給が強く、失業率が低下",
-      "down": "雇用・賃金が鈍化し、失業率が上昇",
-      "impact": "平均時給の上振れは長期金利上昇要因。",
-      "metrics": [
-        {
-          "label": "非農業部門雇用者数",
-          "unit": "K",
-          "previous": "237K",
-          "forecast": "58K",
-          "actual": "-48K",
-          "actual_first_seen": "-48K",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "平均時給 前月比",
-          "unit": "%",
-          "previous": "0.25%",
-          "forecast": "0.30%",
-          "actual": "0.42%",
-          "actual_first_seen": "0.42%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "失業率",
-          "unit": "%",
-          "previous": "4.1%",
-          "forecast": "4.10%",
-          "actual": "4.0%",
-          "actual_first_seen": "4.0%",
-          "source": "BLS公式API"
-        }
-      ],
-      "rate_signal": "up",
-      "rate_signal_label": "金利上昇警戒"
-    },
-    {
-      "id": "147844cc6d3578a6",
-      "name": "米CPI・コアCPI",
-      "date": "2025-02-12",
-      "time": "22:30",
-      "importance": 5,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "特にコアCPI前月比が予想を上回る",
-      "down": "コアCPIが予想を下回る",
-      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
-      "metrics": [
-        {
-          "label": "コアCPI 前月比",
-          "unit": "%",
-          "previous": "0.19%",
-          "forecast": "0.20%",
-          "actual": "0.43%",
-          "actual_first_seen": "0.43%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "CPI 前月比",
-          "unit": "%",
-          "previous": "0.34%",
-          "forecast": "0.20%",
-          "actual": "0.43%",
-          "actual_first_seen": "0.43%",
-          "source": "BLS公式API"
-        }
-      ],
-      "rate_signal": "up",
-      "rate_signal_label": "金利上昇警戒"
-    },
-    {
-      "id": "319a64da871ecfe2",
-      "name": "米PPI",
-      "date": "2025-02-13",
-      "time": "22:30",
-      "importance": 4,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "PPI・コアPPIが予想を上回る",
-      "down": "PPIが予想を下回る",
-      "impact": "CPI/PCEに先行して金利が反応することがある。",
-      "metrics": [
-        {
-          "label": "PPI 前月比",
-          "unit": "%",
-          "previous": "0.41%",
-          "forecast": "0.30%",
-          "actual": "0.63%",
-          "actual_first_seen": "0.63%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "コアPPI 前月比",
-          "unit": "%",
-          "previous": "0.20%",
-          "forecast": "0.30%",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
-      "rate_signal": "up",
-      "rate_signal_label": "金利上昇警戒"
-    },
-    {
       "id": "4264544cd64f1103",
       "name": "マイナーSQ",
       "date": "2025-02-14",
@@ -358,22 +46,6 @@
       "up": "先物・オプションの清算に伴う買い需要が強く出る",
       "down": "清算に伴う売り需要やポジション解消が強く出る",
       "impact": "方向性を決めるイベントというより、寄り付き前後の需給・裁定取引で日経平均や大型株の値動きが大きくなることがある。",
-      "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "f354b144c984cbaf",
-      "name": "輸出入物価指数",
-      "date": "2025-02-14",
-      "time": "22:30",
-      "importance": 3,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "強い結果は金利上昇要因",
-      "down": "弱い結果は金利低下要因",
-      "impact": "米長期金利の変化を確認。",
       "metrics": [],
       "rate_signal": "missing",
       "rate_signal_label": "結果未取得"
@@ -396,162 +68,6 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
-      "id": "12a67e216fff10e6",
-      "name": "生産性・単位労働コスト",
-      "date": "2025-03-06",
-      "time": "22:30",
-      "importance": 3,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "強い結果は金利上昇要因",
-      "down": "弱い結果は金利低下要因",
-      "impact": "米長期金利の変化を確認。",
-      "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "9fe5860dcfc7169d",
-      "name": "米雇用統計",
-      "date": "2025-03-07",
-      "time": "22:30",
-      "importance": 5,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "雇用者数・平均時給が強く、失業率が低下",
-      "down": "雇用・賃金が鈍化し、失業率が上昇",
-      "impact": "平均時給の上振れは長期金利上昇要因。",
-      "metrics": [
-        {
-          "label": "非農業部門雇用者数",
-          "unit": "K",
-          "previous": "-48K",
-          "forecast": "58K",
-          "actual": "42K",
-          "actual_first_seen": "42K",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "平均時給 前月比",
-          "unit": "%",
-          "previous": "0.42%",
-          "forecast": "0.30%",
-          "actual": "0.28%",
-          "actual_first_seen": "0.28%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "失業率",
-          "unit": "%",
-          "previous": "4.0%",
-          "forecast": "4.10%",
-          "actual": "4.2%",
-          "actual_first_seen": "4.2%",
-          "source": "BLS公式API"
-        }
-      ],
-      "rate_signal": "down",
-      "rate_signal_label": "金利低下方向"
-    },
-    {
-      "id": "02cd46bcd6a15588",
-      "name": "JOLTS 求人件数",
-      "date": "2025-03-11",
-      "time": "23:00",
-      "importance": 3,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "求人件数が予想より多い",
-      "down": "求人件数が予想より少ない",
-      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
-      "metrics": [
-        {
-          "label": "JOLTS求人件数",
-          "unit": "M",
-          "previous": "7.36M",
-          "forecast": "7.39M",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "b6395dbadec6db40",
-      "name": "米CPI・コアCPI",
-      "date": "2025-03-12",
-      "time": "21:30",
-      "importance": 5,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "特にコアCPI前月比が予想を上回る",
-      "down": "コアCPIが予想を下回る",
-      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
-      "metrics": [
-        {
-          "label": "コアCPI 前月比",
-          "unit": "%",
-          "previous": "0.43%",
-          "forecast": "0.20%",
-          "actual": "0.25%",
-          "actual_first_seen": "0.25%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "CPI 前月比",
-          "unit": "%",
-          "previous": "0.43%",
-          "forecast": "0.20%",
-          "actual": "0.23%",
-          "actual_first_seen": "0.23%",
-          "source": "BLS公式API"
-        }
-      ],
-      "rate_signal": "up",
-      "rate_signal_label": "金利上昇警戒"
-    },
-    {
-      "id": "2803033524cfd0bf",
-      "name": "米PPI",
-      "date": "2025-03-13",
-      "time": "21:30",
-      "importance": 4,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "PPI・コアPPIが予想を上回る",
-      "down": "PPIが予想を下回る",
-      "impact": "CPI/PCEに先行して金利が反応することがある。",
-      "metrics": [
-        {
-          "label": "PPI 前月比",
-          "unit": "%",
-          "previous": "0.63%",
-          "forecast": "0.30%",
-          "actual": "0.17%",
-          "actual_first_seen": "0.17%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "コアPPI 前月比",
-          "unit": "%",
-          "previous": "0.20%",
-          "forecast": "0.30%",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
-      "rate_signal": "down",
-      "rate_signal_label": "金利低下方向"
-    },
-    {
       "id": "7012be7cd2218c0e",
       "name": "メジャーSQ",
       "date": "2025-03-14",
@@ -566,66 +82,6 @@
       "metrics": [],
       "rate_signal": "missing",
       "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "2b173dee418b4ce1",
-      "name": "輸出入物価指数",
-      "date": "2025-03-18",
-      "time": "21:30",
-      "importance": 3,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "強い結果は金利上昇要因",
-      "down": "弱い結果は金利低下要因",
-      "impact": "米長期金利の変化を確認。",
-      "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "d4f4a330ada0d001",
-      "name": "米雇用統計",
-      "date": "2025-03-20",
-      "time": "23:00",
-      "importance": 5,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "雇用者数・平均時給が強く、失業率が低下",
-      "down": "雇用・賃金が鈍化し、失業率が上昇",
-      "impact": "平均時給の上振れは長期金利上昇要因。",
-      "metrics": [
-        {
-          "label": "非農業部門雇用者数",
-          "unit": "K",
-          "previous": "-48K",
-          "forecast": "58K",
-          "actual": "42K",
-          "actual_first_seen": "42K",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "平均時給 前月比",
-          "unit": "%",
-          "previous": "0.42%",
-          "forecast": "0.30%",
-          "actual": "0.28%",
-          "actual_first_seen": "0.28%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "失業率",
-          "unit": "%",
-          "previous": "4.0%",
-          "forecast": "4.10%",
-          "actual": "4.2%",
-          "actual_first_seen": "4.2%",
-          "source": "BLS公式API"
-        }
-      ],
-      "rate_signal": "down",
-      "rate_signal_label": "金利低下方向"
     },
     {
       "id": "f526e231178c0cd7",
@@ -662,111 +118,6 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
-      "id": "01aefc984d10ffd5",
-      "name": "JOLTS 求人件数",
-      "date": "2025-04-01",
-      "time": "23:00",
-      "importance": 3,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "求人件数が予想より多い",
-      "down": "求人件数が予想より少ない",
-      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
-      "metrics": [
-        {
-          "label": "JOLTS求人件数",
-          "unit": "M",
-          "previous": "7.36M",
-          "forecast": "7.39M",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "b4efcd8c32aaa9c7",
-      "name": "米雇用統計",
-      "date": "2025-04-04",
-      "time": "21:30",
-      "importance": 5,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "雇用者数・平均時給が強く、失業率が低下",
-      "down": "雇用・賃金が鈍化し、失業率が上昇",
-      "impact": "平均時給の上振れは長期金利上昇要因。",
-      "metrics": [
-        {
-          "label": "非農業部門雇用者数",
-          "unit": "K",
-          "previous": "42K",
-          "forecast": "58K",
-          "actual": "67K",
-          "actual_first_seen": "67K",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "平均時給 前月比",
-          "unit": "%",
-          "previous": "0.28%",
-          "forecast": "0.30%",
-          "actual": "0.47%",
-          "actual_first_seen": "0.47%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "失業率",
-          "unit": "%",
-          "previous": "4.2%",
-          "forecast": "4.10%",
-          "actual": "4.2%",
-          "actual_first_seen": "4.2%",
-          "source": "BLS公式API"
-        }
-      ],
-      "rate_signal": "up",
-      "rate_signal_label": "金利上昇警戒"
-    },
-    {
-      "id": "210b1fa28fd27aa4",
-      "name": "米CPI・コアCPI",
-      "date": "2025-04-10",
-      "time": "21:30",
-      "importance": 5,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "特にコアCPI前月比が予想を上回る",
-      "down": "コアCPIが予想を下回る",
-      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
-      "metrics": [
-        {
-          "label": "コアCPI 前月比",
-          "unit": "%",
-          "previous": "0.25%",
-          "forecast": "0.20%",
-          "actual": "0.07%",
-          "actual_first_seen": "0.07%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "CPI 前月比",
-          "unit": "%",
-          "previous": "0.23%",
-          "forecast": "0.20%",
-          "actual": "0.03%",
-          "actual_first_seen": "0.03%",
-          "source": "BLS公式API"
-        }
-      ],
-      "rate_signal": "down",
-      "rate_signal_label": "金利低下方向"
-    },
-    {
       "id": "9033b380012f0800",
       "name": "マイナーSQ",
       "date": "2025-04-11",
@@ -779,99 +130,6 @@
       "down": "清算に伴う売り需要やポジション解消が強く出る",
       "impact": "方向性を決めるイベントというより、寄り付き前後の需給・裁定取引で日経平均や大型株の値動きが大きくなることがある。",
       "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "e7d148467c3daf44",
-      "name": "米PPI",
-      "date": "2025-04-11",
-      "time": "21:30",
-      "importance": 4,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "PPI・コアPPIが予想を上回る",
-      "down": "PPIが予想を下回る",
-      "impact": "CPI/PCEに先行して金利が反応することがある。",
-      "metrics": [
-        {
-          "label": "PPI 前月比",
-          "unit": "%",
-          "previous": "0.17%",
-          "forecast": "0.30%",
-          "actual": "-0.12%",
-          "actual_first_seen": "-0.12%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "コアPPI 前月比",
-          "unit": "%",
-          "previous": "0.20%",
-          "forecast": "0.30%",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
-      "rate_signal": "down",
-      "rate_signal_label": "金利低下方向"
-    },
-    {
-      "id": "071cd24a3cd1e0dd",
-      "name": "輸出入物価指数",
-      "date": "2025-04-15",
-      "time": "21:30",
-      "importance": 3,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "強い結果は金利上昇要因",
-      "down": "弱い結果は金利低下要因",
-      "impact": "米長期金利の変化を確認。",
-      "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "ba8886c567cbef86",
-      "name": "生産性・単位労働コスト",
-      "date": "2025-04-24",
-      "time": "23:00",
-      "importance": 3,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "強い結果は金利上昇要因",
-      "down": "弱い結果は金利低下要因",
-      "impact": "米長期金利の変化を確認。",
-      "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "929496ca7853e474",
-      "name": "JOLTS 求人件数",
-      "date": "2025-04-29",
-      "time": "23:00",
-      "importance": 3,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "求人件数が予想より多い",
-      "down": "求人件数が予想より少ない",
-      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
-      "metrics": [
-        {
-          "label": "JOLTS求人件数",
-          "unit": "M",
-          "previous": "7.36M",
-          "forecast": "7.39M",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
       "rate_signal": "missing",
       "rate_signal_label": "結果未取得"
     },
@@ -893,66 +151,6 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
-      "id": "3b455e5f00f2cd95",
-      "name": "米雇用統計",
-      "date": "2025-05-02",
-      "time": "21:30",
-      "importance": 5,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "雇用者数・平均時給が強く、失業率が低下",
-      "down": "雇用・賃金が鈍化し、失業率が上昇",
-      "impact": "平均時給の上振れは長期金利上昇要因。",
-      "metrics": [
-        {
-          "label": "非農業部門雇用者数",
-          "unit": "K",
-          "previous": "67K",
-          "forecast": "58K",
-          "actual": "108K",
-          "actual_first_seen": "108K",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "平均時給 前月比",
-          "unit": "%",
-          "previous": "0.47%",
-          "forecast": "0.30%",
-          "actual": "0.03%",
-          "actual_first_seen": "0.03%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "失業率",
-          "unit": "%",
-          "previous": "4.2%",
-          "forecast": "4.10%",
-          "actual": "4.2%",
-          "actual_first_seen": "4.2%",
-          "source": "BLS公式API"
-        }
-      ],
-      "rate_signal": "down",
-      "rate_signal_label": "金利低下方向"
-    },
-    {
-      "id": "52625bff16739669",
-      "name": "生産性・単位労働コスト",
-      "date": "2025-05-08",
-      "time": "21:30",
-      "importance": 3,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "強い結果は金利上昇要因",
-      "down": "弱い結果は金利低下要因",
-      "impact": "米長期金利の変化を確認。",
-      "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
       "id": "124beeb46088e942",
       "name": "マイナーSQ",
       "date": "2025-05-09",
@@ -964,108 +162,6 @@
       "up": "先物・オプションの清算に伴う買い需要が強く出る",
       "down": "清算に伴う売り需要やポジション解消が強く出る",
       "impact": "方向性を決めるイベントというより、寄り付き前後の需給・裁定取引で日経平均や大型株の値動きが大きくなることがある。",
-      "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "c7c542f4bd150624",
-      "name": "米CPI・コアCPI",
-      "date": "2025-05-13",
-      "time": "21:30",
-      "importance": 5,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "特にコアCPI前月比が予想を上回る",
-      "down": "コアCPIが予想を下回る",
-      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
-      "metrics": [
-        {
-          "label": "コアCPI 前月比",
-          "unit": "%",
-          "previous": "0.07%",
-          "forecast": "0.20%",
-          "actual": "0.24%",
-          "actual_first_seen": "0.24%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "CPI 前月比",
-          "unit": "%",
-          "previous": "0.03%",
-          "forecast": "0.20%",
-          "actual": "0.16%",
-          "actual_first_seen": "0.16%",
-          "source": "BLS公式API"
-        }
-      ],
-      "rate_signal": "neutral",
-      "rate_signal_label": "中立・まちまち"
-    },
-    {
-      "id": "5b4e4c713bf845d0",
-      "name": "米PPI",
-      "date": "2025-05-15",
-      "time": "21:30",
-      "importance": 4,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "PPI・コアPPIが予想を上回る",
-      "down": "PPIが予想を下回る",
-      "impact": "CPI/PCEに先行して金利が反応することがある。",
-      "metrics": [
-        {
-          "label": "PPI 前月比",
-          "unit": "%",
-          "previous": "-0.12%",
-          "forecast": "0.30%",
-          "actual": "-0.27%",
-          "actual_first_seen": "-0.27%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "コアPPI 前月比",
-          "unit": "%",
-          "previous": "0.20%",
-          "forecast": "0.30%",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
-      "rate_signal": "down",
-      "rate_signal_label": "金利低下方向"
-    },
-    {
-      "id": "6aa36cfe3822c648",
-      "name": "輸出入物価指数",
-      "date": "2025-05-16",
-      "time": "21:30",
-      "importance": 3,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "強い結果は金利上昇要因",
-      "down": "弱い結果は金利低下要因",
-      "impact": "米長期金利の変化を確認。",
-      "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "3538d75637819497",
-      "name": "生産性・単位労働コスト",
-      "date": "2025-05-29",
-      "time": "23:00",
-      "importance": 3,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "強い結果は金利上昇要因",
-      "down": "弱い結果は金利低下要因",
-      "impact": "米長期金利の変化を確認。",
       "metrics": [],
       "rate_signal": "missing",
       "rate_signal_label": "結果未取得"
@@ -1088,162 +184,6 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
-      "id": "84b18e9513e7a45c",
-      "name": "JOLTS 求人件数",
-      "date": "2025-06-03",
-      "time": "23:00",
-      "importance": 3,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "求人件数が予想より多い",
-      "down": "求人件数が予想より少ない",
-      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
-      "metrics": [
-        {
-          "label": "JOLTS求人件数",
-          "unit": "M",
-          "previous": "7.36M",
-          "forecast": "7.39M",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "b2618d8e1fda8a66",
-      "name": "生産性・単位労働コスト",
-      "date": "2025-06-05",
-      "time": "21:30",
-      "importance": 3,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "強い結果は金利上昇要因",
-      "down": "弱い結果は金利低下要因",
-      "impact": "米長期金利の変化を確認。",
-      "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "16a816cce690b7cf",
-      "name": "米雇用統計",
-      "date": "2025-06-06",
-      "time": "21:30",
-      "importance": 5,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "雇用者数・平均時給が強く、失業率が低下",
-      "down": "雇用・賃金が鈍化し、失業率が上昇",
-      "impact": "平均時給の上振れは長期金利上昇要因。",
-      "metrics": [
-        {
-          "label": "非農業部門雇用者数",
-          "unit": "K",
-          "previous": "108K",
-          "forecast": "58K",
-          "actual": "13K",
-          "actual_first_seen": "13K",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "平均時給 前月比",
-          "unit": "%",
-          "previous": "0.03%",
-          "forecast": "0.30%",
-          "actual": "0.44%",
-          "actual_first_seen": "0.44%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "失業率",
-          "unit": "%",
-          "previous": "4.2%",
-          "forecast": "4.10%",
-          "actual": "4.3%",
-          "actual_first_seen": "4.3%",
-          "source": "BLS公式API"
-        }
-      ],
-      "rate_signal": "down",
-      "rate_signal_label": "金利低下方向"
-    },
-    {
-      "id": "398ae217b07d3d09",
-      "name": "米CPI・コアCPI",
-      "date": "2025-06-11",
-      "time": "21:30",
-      "importance": 5,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "特にコアCPI前月比が予想を上回る",
-      "down": "コアCPIが予想を下回る",
-      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
-      "metrics": [
-        {
-          "label": "コアCPI 前月比",
-          "unit": "%",
-          "previous": "0.24%",
-          "forecast": "0.20%",
-          "actual": "0.13%",
-          "actual_first_seen": "0.13%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "CPI 前月比",
-          "unit": "%",
-          "previous": "0.16%",
-          "forecast": "0.20%",
-          "actual": "0.10%",
-          "actual_first_seen": "0.10%",
-          "source": "BLS公式API"
-        }
-      ],
-      "rate_signal": "down",
-      "rate_signal_label": "金利低下方向"
-    },
-    {
-      "id": "ead0bdf809808270",
-      "name": "米PPI",
-      "date": "2025-06-12",
-      "time": "21:30",
-      "importance": 4,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "PPI・コアPPIが予想を上回る",
-      "down": "PPIが予想を下回る",
-      "impact": "CPI/PCEに先行して金利が反応することがある。",
-      "metrics": [
-        {
-          "label": "PPI 前月比",
-          "unit": "%",
-          "previous": "-0.27%",
-          "forecast": "0.30%",
-          "actual": "0.34%",
-          "actual_first_seen": "0.34%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "コアPPI 前月比",
-          "unit": "%",
-          "previous": "0.20%",
-          "forecast": "0.30%",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
-      "rate_signal": "up",
-      "rate_signal_label": "金利上昇警戒"
-    },
-    {
       "id": "586211c56f3cd735",
       "name": "メジャーSQ",
       "date": "2025-06-13",
@@ -1255,22 +195,6 @@
       "up": "先物・オプションの清算に伴う買い需要が強く出る",
       "down": "清算に伴う売り需要やポジション解消が強く出る",
       "impact": "方向性を決めるイベントというより、寄り付き前後の需給・裁定取引で日経平均や大型株の値動きが大きくなることがある。",
-      "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "f9113b1fe3671a5d",
-      "name": "輸出入物価指数",
-      "date": "2025-06-17",
-      "time": "21:30",
-      "importance": 3,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "強い結果は金利上昇要因",
-      "down": "弱い結果は金利低下要因",
-      "impact": "米長期金利の変化を確認。",
       "metrics": [],
       "rate_signal": "missing",
       "rate_signal_label": "結果未取得"
@@ -1293,22 +217,6 @@
       "note": "通常は3・6・9・12月の第3金曜引け後。祝日等で変更される場合は公式日程を優先。"
     },
     {
-      "id": "ade5b0d864819b07",
-      "name": "生産性・単位労働コスト",
-      "date": "2025-06-26",
-      "time": "23:00",
-      "importance": 3,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "強い結果は金利上昇要因",
-      "down": "弱い結果は金利低下要因",
-      "impact": "米長期金利の変化を確認。",
-      "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
       "id": "09062b419b39ec22",
       "name": "四半期末リバランス警戒",
       "date": "2025-06-30",
@@ -1326,76 +234,6 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
-      "id": "e7cc7ee3110be517",
-      "name": "JOLTS 求人件数",
-      "date": "2025-07-01",
-      "time": "23:00",
-      "importance": 3,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "求人件数が予想より多い",
-      "down": "求人件数が予想より少ない",
-      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
-      "metrics": [
-        {
-          "label": "JOLTS求人件数",
-          "unit": "M",
-          "previous": "7.36M",
-          "forecast": "7.39M",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "6d509dac4a597c69",
-      "name": "米雇用統計",
-      "date": "2025-07-03",
-      "time": "21:30",
-      "importance": 5,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "雇用者数・平均時給が強く、失業率が低下",
-      "down": "雇用・賃金が鈍化し、失業率が上昇",
-      "impact": "平均時給の上振れは長期金利上昇要因。",
-      "metrics": [
-        {
-          "label": "非農業部門雇用者数",
-          "unit": "K",
-          "previous": "13K",
-          "forecast": "58K",
-          "actual": "-20K",
-          "actual_first_seen": "-20K",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "平均時給 前月比",
-          "unit": "%",
-          "previous": "0.44%",
-          "forecast": "0.30%",
-          "actual": "0.22%",
-          "actual_first_seen": "0.22%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "失業率",
-          "unit": "%",
-          "previous": "4.3%",
-          "forecast": "4.10%",
-          "actual": "4.1%",
-          "actual_first_seen": "4.1%",
-          "source": "BLS公式API"
-        }
-      ],
-      "rate_signal": "down",
-      "rate_signal_label": "金利低下方向"
-    },
-    {
       "id": "f05176989950b8df",
       "name": "マイナーSQ",
       "date": "2025-07-11",
@@ -1408,118 +246,6 @@
       "down": "清算に伴う売り需要やポジション解消が強く出る",
       "impact": "方向性を決めるイベントというより、寄り付き前後の需給・裁定取引で日経平均や大型株の値動きが大きくなることがある。",
       "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "1e205172139aeddc",
-      "name": "米CPI・コアCPI",
-      "date": "2025-07-15",
-      "time": "21:30",
-      "importance": 5,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "特にコアCPI前月比が予想を上回る",
-      "down": "コアCPIが予想を下回る",
-      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
-      "metrics": [
-        {
-          "label": "コアCPI 前月比",
-          "unit": "%",
-          "previous": "0.13%",
-          "forecast": "0.20%",
-          "actual": "0.23%",
-          "actual_first_seen": "0.23%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "CPI 前月比",
-          "unit": "%",
-          "previous": "0.10%",
-          "forecast": "0.20%",
-          "actual": "0.25%",
-          "actual_first_seen": "0.25%",
-          "source": "BLS公式API"
-        }
-      ],
-      "rate_signal": "up",
-      "rate_signal_label": "金利上昇警戒"
-    },
-    {
-      "id": "3371282e559c8b55",
-      "name": "米PPI",
-      "date": "2025-07-16",
-      "time": "21:30",
-      "importance": 4,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "PPI・コアPPIが予想を上回る",
-      "down": "PPIが予想を下回る",
-      "impact": "CPI/PCEに先行して金利が反応することがある。",
-      "metrics": [
-        {
-          "label": "PPI 前月比",
-          "unit": "%",
-          "previous": "0.34%",
-          "forecast": "0.30%",
-          "actual": "0.16%",
-          "actual_first_seen": "0.16%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "コアPPI 前月比",
-          "unit": "%",
-          "previous": "0.20%",
-          "forecast": "0.30%",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
-      "rate_signal": "down",
-      "rate_signal_label": "金利低下方向"
-    },
-    {
-      "id": "34fc3bc401d89cb0",
-      "name": "輸出入物価指数",
-      "date": "2025-07-17",
-      "time": "21:30",
-      "importance": 3,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "強い結果は金利上昇要因",
-      "down": "弱い結果は金利低下要因",
-      "impact": "米長期金利の変化を確認。",
-      "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "f7b78c4a5c50ca43",
-      "name": "JOLTS 求人件数",
-      "date": "2025-07-29",
-      "time": "23:00",
-      "importance": 3,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "求人件数が予想より多い",
-      "down": "求人件数が予想より少ない",
-      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
-      "metrics": [
-        {
-          "label": "JOLTS求人件数",
-          "unit": "M",
-          "previous": "7.36M",
-          "forecast": "7.39M",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
       "rate_signal": "missing",
       "rate_signal_label": "結果未取得"
     },
@@ -1541,66 +267,6 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
-      "id": "89bbc54bed6cf7cb",
-      "name": "米雇用統計",
-      "date": "2025-08-01",
-      "time": "21:30",
-      "importance": 5,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "雇用者数・平均時給が強く、失業率が低下",
-      "down": "雇用・賃金が鈍化し、失業率が上昇",
-      "impact": "平均時給の上振れは長期金利上昇要因。",
-      "metrics": [
-        {
-          "label": "非農業部門雇用者数",
-          "unit": "K",
-          "previous": "-20K",
-          "forecast": "58K",
-          "actual": "64K",
-          "actual_first_seen": "64K",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "平均時給 前月比",
-          "unit": "%",
-          "previous": "0.22%",
-          "forecast": "0.30%",
-          "actual": "0.30%",
-          "actual_first_seen": "0.30%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "失業率",
-          "unit": "%",
-          "previous": "4.1%",
-          "forecast": "4.10%",
-          "actual": "4.3%",
-          "actual_first_seen": "4.3%",
-          "source": "BLS公式API"
-        }
-      ],
-      "rate_signal": "neutral",
-      "rate_signal_label": "中立・まちまち"
-    },
-    {
-      "id": "04d6ad89b69712a0",
-      "name": "生産性・単位労働コスト",
-      "date": "2025-08-07",
-      "time": "21:30",
-      "importance": 3,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "強い結果は金利上昇要因",
-      "down": "弱い結果は金利低下要因",
-      "impact": "米長期金利の変化を確認。",
-      "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
       "id": "3a9755f42517c5eb",
       "name": "マイナーSQ",
       "date": "2025-08-08",
@@ -1612,92 +278,6 @@
       "up": "先物・オプションの清算に伴う買い需要が強く出る",
       "down": "清算に伴う売り需要やポジション解消が強く出る",
       "impact": "方向性を決めるイベントというより、寄り付き前後の需給・裁定取引で日経平均や大型株の値動きが大きくなることがある。",
-      "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "5f3d6cb944d0c4ac",
-      "name": "米CPI・コアCPI",
-      "date": "2025-08-12",
-      "time": "21:30",
-      "importance": 5,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "特にコアCPI前月比が予想を上回る",
-      "down": "コアCPIが予想を下回る",
-      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
-      "metrics": [
-        {
-          "label": "コアCPI 前月比",
-          "unit": "%",
-          "previous": "0.23%",
-          "forecast": "0.20%",
-          "actual": "0.31%",
-          "actual_first_seen": "0.31%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "CPI 前月比",
-          "unit": "%",
-          "previous": "0.25%",
-          "forecast": "0.20%",
-          "actual": "0.23%",
-          "actual_first_seen": "0.23%",
-          "source": "BLS公式API"
-        }
-      ],
-      "rate_signal": "up",
-      "rate_signal_label": "金利上昇警戒"
-    },
-    {
-      "id": "1907f907c98fead4",
-      "name": "米PPI",
-      "date": "2025-08-14",
-      "time": "21:30",
-      "importance": 4,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "PPI・コアPPIが予想を上回る",
-      "down": "PPIが予想を下回る",
-      "impact": "CPI/PCEに先行して金利が反応することがある。",
-      "metrics": [
-        {
-          "label": "PPI 前月比",
-          "unit": "%",
-          "previous": "0.16%",
-          "forecast": "0.30%",
-          "actual": "0.81%",
-          "actual_first_seen": "0.81%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "コアPPI 前月比",
-          "unit": "%",
-          "previous": "0.20%",
-          "forecast": "0.30%",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
-      "rate_signal": "up",
-      "rate_signal_label": "金利上昇警戒"
-    },
-    {
-      "id": "1ebe476b555b8871",
-      "name": "輸出入物価指数",
-      "date": "2025-08-15",
-      "time": "21:30",
-      "importance": 3,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "強い結果は金利上昇要因",
-      "down": "弱い結果は金利低下要因",
-      "impact": "米長期金利の変化を確認。",
       "metrics": [],
       "rate_signal": "missing",
       "rate_signal_label": "結果未取得"
@@ -1720,162 +300,6 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
-      "id": "b3f1082c9d395808",
-      "name": "JOLTS 求人件数",
-      "date": "2025-09-03",
-      "time": "23:00",
-      "importance": 3,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "求人件数が予想より多い",
-      "down": "求人件数が予想より少ない",
-      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
-      "metrics": [
-        {
-          "label": "JOLTS求人件数",
-          "unit": "M",
-          "previous": "7.36M",
-          "forecast": "7.39M",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "50766310bf2b1805",
-      "name": "生産性・単位労働コスト",
-      "date": "2025-09-04",
-      "time": "21:30",
-      "importance": 3,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "強い結果は金利上昇要因",
-      "down": "弱い結果は金利低下要因",
-      "impact": "米長期金利の変化を確認。",
-      "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "1f8e73321d9bd4f7",
-      "name": "米雇用統計",
-      "date": "2025-09-05",
-      "time": "21:30",
-      "importance": 5,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "雇用者数・平均時給が強く、失業率が低下",
-      "down": "雇用・賃金が鈍化し、失業率が上昇",
-      "impact": "平均時給の上振れは長期金利上昇要因。",
-      "metrics": [
-        {
-          "label": "非農業部門雇用者数",
-          "unit": "K",
-          "previous": "64K",
-          "forecast": "58K",
-          "actual": "-70K",
-          "actual_first_seen": "-70K",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "平均時給 前月比",
-          "unit": "%",
-          "previous": "0.30%",
-          "forecast": "0.30%",
-          "actual": "0.41%",
-          "actual_first_seen": "0.41%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "失業率",
-          "unit": "%",
-          "previous": "4.3%",
-          "forecast": "4.10%",
-          "actual": "4.3%",
-          "actual_first_seen": "4.3%",
-          "source": "BLS公式API"
-        }
-      ],
-      "rate_signal": "down",
-      "rate_signal_label": "金利低下方向"
-    },
-    {
-      "id": "b7caf9b708ed1090",
-      "name": "米PPI",
-      "date": "2025-09-10",
-      "time": "21:30",
-      "importance": 4,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "PPI・コアPPIが予想を上回る",
-      "down": "PPIが予想を下回る",
-      "impact": "CPI/PCEに先行して金利が反応することがある。",
-      "metrics": [
-        {
-          "label": "PPI 前月比",
-          "unit": "%",
-          "previous": "0.81%",
-          "forecast": "0.30%",
-          "actual": "-0.18%",
-          "actual_first_seen": "-0.18%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "コアPPI 前月比",
-          "unit": "%",
-          "previous": "0.20%",
-          "forecast": "0.30%",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
-      "rate_signal": "down",
-      "rate_signal_label": "金利低下方向"
-    },
-    {
-      "id": "d952709c3d7dc2d7",
-      "name": "米CPI・コアCPI",
-      "date": "2025-09-11",
-      "time": "21:30",
-      "importance": 5,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "特にコアCPI前月比が予想を上回る",
-      "down": "コアCPIが予想を下回る",
-      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
-      "metrics": [
-        {
-          "label": "コアCPI 前月比",
-          "unit": "%",
-          "previous": "0.31%",
-          "forecast": "0.20%",
-          "actual": "0.31%",
-          "actual_first_seen": "0.31%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "CPI 前月比",
-          "unit": "%",
-          "previous": "0.23%",
-          "forecast": "0.20%",
-          "actual": "0.35%",
-          "actual_first_seen": "0.35%",
-          "source": "BLS公式API"
-        }
-      ],
-      "rate_signal": "up",
-      "rate_signal_label": "金利上昇警戒"
-    },
-    {
       "id": "d546f1adcfd4e5e6",
       "name": "メジャーSQ",
       "date": "2025-09-12",
@@ -1887,22 +311,6 @@
       "up": "先物・オプションの清算に伴う買い需要が強く出る",
       "down": "清算に伴う売り需要やポジション解消が強く出る",
       "impact": "方向性を決めるイベントというより、寄り付き前後の需給・裁定取引で日経平均や大型株の値動きが大きくなることがある。",
-      "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "c759d51920c4c8bb",
-      "name": "輸出入物価指数",
-      "date": "2025-09-16",
-      "time": "21:30",
-      "importance": 3,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "強い結果は金利上昇要因",
-      "down": "弱い結果は金利低下要因",
-      "impact": "米長期金利の変化を確認。",
       "metrics": [],
       "rate_signal": "missing",
       "rate_signal_label": "結果未取得"
@@ -1942,32 +350,6 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
-      "id": "763b4d4b9b91963d",
-      "name": "JOLTS 求人件数",
-      "date": "2025-09-30",
-      "time": "23:00",
-      "importance": 3,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "求人件数が予想より多い",
-      "down": "求人件数が予想より少ない",
-      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
-      "metrics": [
-        {
-          "label": "JOLTS求人件数",
-          "unit": "M",
-          "previous": "7.36M",
-          "forecast": "7.39M",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
       "id": "1dd8792b17d1bcde",
       "name": "マイナーSQ",
       "date": "2025-10-10",
@@ -1982,41 +364,6 @@
       "metrics": [],
       "rate_signal": "missing",
       "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "ed9c67cf5d3e457b",
-      "name": "米CPI・コアCPI",
-      "date": "2025-10-24",
-      "time": "21:30",
-      "importance": 5,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "特にコアCPI前月比が予想を上回る",
-      "down": "コアCPIが予想を下回る",
-      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
-      "metrics": [
-        {
-          "label": "コアCPI 前月比",
-          "unit": "%",
-          "previous": "0.31%",
-          "forecast": "0.20%",
-          "actual": "0.22%",
-          "actual_first_seen": "0.22%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "CPI 前月比",
-          "unit": "%",
-          "previous": "0.35%",
-          "forecast": "0.20%",
-          "actual": "0.30%",
-          "actual_first_seen": "0.30%",
-          "source": "BLS公式API"
-        }
-      ],
-      "rate_signal": "up",
-      "rate_signal_label": "金利上昇警戒"
     },
     {
       "id": "943d1e5594787e16",
@@ -2052,85 +399,6 @@
       "rate_signal_label": "結果未取得"
     },
     {
-      "id": "baabdd9a4b8e64aa",
-      "name": "米雇用統計",
-      "date": "2025-11-20",
-      "time": "22:30",
-      "importance": 5,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "雇用者数・平均時給が強く、失業率が低下",
-      "down": "雇用・賃金が鈍化し、失業率が上昇",
-      "impact": "平均時給の上振れは長期金利上昇要因。",
-      "metrics": [
-        {
-          "label": "非農業部門雇用者数",
-          "unit": "K",
-          "previous": "76K",
-          "forecast": "58K",
-          "actual": "-140K",
-          "actual_first_seen": "-140K",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "平均時給 前月比",
-          "unit": "%",
-          "previous": "0.22%",
-          "forecast": "0.30%",
-          "actual": "0.41%",
-          "actual_first_seen": "0.41%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "失業率",
-          "unit": "%",
-          "previous": "4.4%",
-          "forecast": "4.10%",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
-      "rate_signal": "neutral",
-      "rate_signal_label": "中立・まちまち"
-    },
-    {
-      "id": "98d0ce0b994ef06d",
-      "name": "米PPI",
-      "date": "2025-11-25",
-      "time": "22:30",
-      "importance": 4,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "PPI・コアPPIが予想を上回る",
-      "down": "PPIが予想を下回る",
-      "impact": "CPI/PCEに先行して金利が反応することがある。",
-      "metrics": [
-        {
-          "label": "PPI 前月比",
-          "unit": "%",
-          "previous": "0.61%",
-          "forecast": "0.30%",
-          "actual": "0.13%",
-          "actual_first_seen": "0.13%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "コアPPI 前月比",
-          "unit": "%",
-          "previous": "0.20%",
-          "forecast": "0.30%",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
-      "rate_signal": "down",
-      "rate_signal_label": "金利低下方向"
-    },
-    {
       "id": "bb255e8eddaaf728",
       "name": "月末リバランス警戒",
       "date": "2025-11-28",
@@ -2148,48 +416,6 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
-      "id": "75a14ef9ea5981cd",
-      "name": "輸出入物価指数",
-      "date": "2025-12-03",
-      "time": "22:30",
-      "importance": 3,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "強い結果は金利上昇要因",
-      "down": "弱い結果は金利低下要因",
-      "impact": "米長期金利の変化を確認。",
-      "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "36921a4f6f80f1e5",
-      "name": "JOLTS 求人件数",
-      "date": "2025-12-10",
-      "time": "00:00",
-      "importance": 3,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "求人件数が予想より多い",
-      "down": "求人件数が予想より少ない",
-      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
-      "metrics": [
-        {
-          "label": "JOLTS求人件数",
-          "unit": "M",
-          "previous": "7.36M",
-          "forecast": "7.39M",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
       "id": "f7f178489fd23b0f",
       "name": "メジャーSQ",
       "date": "2025-12-12",
@@ -2202,85 +428,6 @@
       "down": "清算に伴う売り需要やポジション解消が強く出る",
       "impact": "方向性を決めるイベントというより、寄り付き前後の需給・裁定取引で日経平均や大型株の値動きが大きくなることがある。",
       "metrics": [],
-      "rate_signal": "missing",
-      "rate_signal_label": "結果未取得"
-    },
-    {
-      "id": "e3481f48eba3b18d",
-      "name": "米雇用統計",
-      "date": "2025-12-16",
-      "time": "22:30",
-      "importance": 5,
-      "category": "雇用",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "雇用者数・平均時給が強く、失業率が低下",
-      "down": "雇用・賃金が鈍化し、失業率が上昇",
-      "impact": "平均時給の上振れは長期金利上昇要因。",
-      "metrics": [
-        {
-          "label": "非農業部門雇用者数",
-          "unit": "K",
-          "previous": "-140K",
-          "forecast": "58K",
-          "actual": "41K",
-          "actual_first_seen": "41K",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "平均時給 前月比",
-          "unit": "%",
-          "previous": "0.41%",
-          "forecast": "0.30%",
-          "actual": "0.41%",
-          "actual_first_seen": "0.41%",
-          "source": "BLS公式API"
-        },
-        {
-          "label": "失業率",
-          "unit": "%",
-          "previous": "4.10%",
-          "forecast": "4.10%",
-          "actual": "4.5%",
-          "actual_first_seen": "4.5%",
-          "source": "BLS公式API"
-        }
-      ],
-      "rate_signal": "down",
-      "rate_signal_label": "金利低下方向"
-    },
-    {
-      "id": "d2f415911464420c",
-      "name": "米CPI・コアCPI",
-      "date": "2025-12-18",
-      "time": "22:30",
-      "importance": 5,
-      "category": "インフレ",
-      "source": "BLS",
-      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
-      "up": "特にコアCPI前月比が予想を上回る",
-      "down": "コアCPIが予想を下回る",
-      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
-      "metrics": [
-        {
-          "label": "コアCPI 前月比",
-          "unit": "%",
-          "previous": "0.20%",
-          "forecast": "0.20%",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        },
-        {
-          "label": "CPI 前月比",
-          "unit": "%",
-          "previous": "0.20%",
-          "forecast": "0.20%",
-          "actual": "",
-          "actual_first_seen": "",
-          "source": "公開経済カレンダー（補助）"
-        }
-      ],
       "rate_signal": "missing",
       "rate_signal_label": "結果未取得"
     },
@@ -4248,6 +2395,22 @@
       "rate_signal_label": "結果未取得"
     },
     {
+      "id": "a5f638ef9be4bea7",
+      "name": "生産性・単位労働コスト",
+      "date": "2026-08-26",
+      "time": "23:00",
+      "importance": 3,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "強い結果は金利上昇要因",
+      "down": "弱い結果は金利低下要因",
+      "impact": "米長期金利の変化を確認。",
+      "metrics": [],
+      "rate_signal": "missing",
+      "rate_signal_label": "結果未取得"
+    },
+    {
       "id": "0880195564c337f2",
       "name": "NVIDIA 決算（FY2027 Q2）",
       "date": "2026-08-27",
@@ -5563,6 +3726,32 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
+      "id": "24a31c3637677e38",
+      "name": "JOLTS 求人件数",
+      "date": "2027-01-06",
+      "time": "00:00",
+      "importance": 3,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "求人件数が予想より多い",
+      "down": "求人件数が予想より少ない",
+      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
+      "metrics": [
+        {
+          "label": "JOLTS求人件数",
+          "unit": "M",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
       "id": "690868cf5b31b465",
       "name": "マイナーSQ",
       "date": "2027-01-08",
@@ -5574,6 +3763,136 @@
       "up": "先物・オプションの清算に伴う買い需要が強く出る",
       "down": "清算に伴う売り需要やポジション解消が強く出る",
       "impact": "方向性を決めるイベントというより、寄り付き前後の需給・裁定取引で日経平均や大型株の値動きが大きくなることがある。",
+      "metrics": [],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "b0c2c525aba93e35",
+      "name": "米雇用統計",
+      "date": "2027-01-08",
+      "time": "22:30",
+      "importance": 5,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "雇用者数・平均時給が強く、失業率が低下",
+      "down": "雇用・賃金が鈍化し、失業率が上昇",
+      "impact": "平均時給の上振れは長期金利上昇要因。",
+      "metrics": [
+        {
+          "label": "非農業部門雇用者数",
+          "unit": "K",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "平均時給 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "失業率",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "d850c2fe8e92f55f",
+      "name": "米CPI・コアCPI",
+      "date": "2027-01-13",
+      "time": "22:30",
+      "importance": 5,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "特にコアCPI前月比が予想を上回る",
+      "down": "コアCPIが予想を下回る",
+      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
+      "metrics": [
+        {
+          "label": "コアCPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "CPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "b452c6a359428d95",
+      "name": "米PPI",
+      "date": "2027-01-14",
+      "time": "22:30",
+      "importance": 4,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "PPI・コアPPIが予想を上回る",
+      "down": "PPIが予想を下回る",
+      "impact": "CPI/PCEに先行して金利が反応することがある。",
+      "metrics": [
+        {
+          "label": "PPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "コアPPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "5cb9a34830ee411b",
+      "name": "輸出入物価指数",
+      "date": "2027-01-15",
+      "time": "22:30",
+      "importance": 3,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "強い結果は金利上昇要因",
+      "down": "弱い結果は金利低下要因",
+      "impact": "米長期金利の変化を確認。",
       "metrics": [],
       "rate_signal": "pending",
       "rate_signal_label": "発表待ち"
@@ -5612,6 +3931,92 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
+      "id": "02f8aa0bd311f7e9",
+      "name": "JOLTS 求人件数",
+      "date": "2027-02-03",
+      "time": "00:00",
+      "importance": 3,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "求人件数が予想より多い",
+      "down": "求人件数が予想より少ない",
+      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
+      "metrics": [
+        {
+          "label": "JOLTS求人件数",
+          "unit": "M",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "4dc0a9b038fd4688",
+      "name": "生産性・単位労働コスト",
+      "date": "2027-02-04",
+      "time": "22:30",
+      "importance": 3,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "強い結果は金利上昇要因",
+      "down": "弱い結果は金利低下要因",
+      "impact": "米長期金利の変化を確認。",
+      "metrics": [],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "157fb0dd93e0842f",
+      "name": "米雇用統計",
+      "date": "2027-02-05",
+      "time": "22:30",
+      "importance": 5,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "雇用者数・平均時給が強く、失業率が低下",
+      "down": "雇用・賃金が鈍化し、失業率が上昇",
+      "impact": "平均時給の上振れは長期金利上昇要因。",
+      "metrics": [
+        {
+          "label": "非農業部門雇用者数",
+          "unit": "K",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "平均時給 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "失業率",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
       "id": "250a4e9ec57f42f9",
       "name": "MSCI指数レビュー結果発表",
       "date": "2027-02-09",
@@ -5628,6 +4033,41 @@
       "rate_signal_label": "発表待ち"
     },
     {
+      "id": "794c3b924a686f0e",
+      "name": "米CPI・コアCPI",
+      "date": "2027-02-11",
+      "time": "22:30",
+      "importance": 5,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "特にコアCPI前月比が予想を上回る",
+      "down": "コアCPIが予想を下回る",
+      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
+      "metrics": [
+        {
+          "label": "コアCPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "CPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
       "id": "73382863e56069b2",
       "name": "マイナーSQ",
       "date": "2027-02-12",
@@ -5639,6 +4079,57 @@
       "up": "先物・オプションの清算に伴う買い需要が強く出る",
       "down": "清算に伴う売り需要やポジション解消が強く出る",
       "impact": "方向性を決めるイベントというより、寄り付き前後の需給・裁定取引で日経平均や大型株の値動きが大きくなることがある。",
+      "metrics": [],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "e6efe77199b3b645",
+      "name": "米PPI",
+      "date": "2027-02-12",
+      "time": "22:30",
+      "importance": 4,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "PPI・コアPPIが予想を上回る",
+      "down": "PPIが予想を下回る",
+      "impact": "CPI/PCEに先行して金利が反応することがある。",
+      "metrics": [
+        {
+          "label": "PPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "コアPPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "ca98b767461ccdd1",
+      "name": "輸出入物価指数",
+      "date": "2027-02-17",
+      "time": "22:30",
+      "importance": 3,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "強い結果は金利上昇要因",
+      "down": "弱い結果は金利低下要因",
+      "impact": "米長期金利の変化を確認。",
       "metrics": [],
       "rate_signal": "pending",
       "rate_signal_label": "発表待ち"
@@ -5677,6 +4168,127 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
+      "id": "c51d5f39a5778e2c",
+      "name": "生産性・単位労働コスト",
+      "date": "2027-03-04",
+      "time": "22:30",
+      "importance": 3,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "強い結果は金利上昇要因",
+      "down": "弱い結果は金利低下要因",
+      "impact": "米長期金利の変化を確認。",
+      "metrics": [],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "3fe90469b8131648",
+      "name": "米雇用統計",
+      "date": "2027-03-05",
+      "time": "22:30",
+      "importance": 5,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "雇用者数・平均時給が強く、失業率が低下",
+      "down": "雇用・賃金が鈍化し、失業率が上昇",
+      "impact": "平均時給の上振れは長期金利上昇要因。",
+      "metrics": [
+        {
+          "label": "非農業部門雇用者数",
+          "unit": "K",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "平均時給 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "失業率",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "10bbb2f97efd15f3",
+      "name": "JOLTS 求人件数",
+      "date": "2027-03-10",
+      "time": "00:00",
+      "importance": 3,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "求人件数が予想より多い",
+      "down": "求人件数が予想より少ない",
+      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
+      "metrics": [
+        {
+          "label": "JOLTS求人件数",
+          "unit": "M",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "1eb1d5532e676998",
+      "name": "米CPI・コアCPI",
+      "date": "2027-03-10",
+      "time": "22:30",
+      "importance": 5,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "特にコアCPI前月比が予想を上回る",
+      "down": "コアCPIが予想を下回る",
+      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
+      "metrics": [
+        {
+          "label": "コアCPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "CPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
       "id": "9d79565a90387a8f",
       "name": "メジャーSQ",
       "date": "2027-03-12",
@@ -5688,6 +4300,57 @@
       "up": "先物・オプションの清算に伴う買い需要が強く出る",
       "down": "清算に伴う売り需要やポジション解消が強く出る",
       "impact": "方向性を決めるイベントというより、寄り付き前後の需給・裁定取引で日経平均や大型株の値動きが大きくなることがある。",
+      "metrics": [],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "7f3bbf3c67d92538",
+      "name": "米PPI",
+      "date": "2027-03-12",
+      "time": "22:30",
+      "importance": 4,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "PPI・コアPPIが予想を上回る",
+      "down": "PPIが予想を下回る",
+      "impact": "CPI/PCEに先行して金利が反応することがある。",
+      "metrics": [
+        {
+          "label": "PPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "コアPPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "edf4d2ca18fb36fa",
+      "name": "輸出入物価指数",
+      "date": "2027-03-17",
+      "time": "21:30",
+      "importance": 3,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "強い結果は金利上昇要因",
+      "down": "弱い結果は金利低下要因",
+      "impact": "米長期金利の変化を確認。",
       "metrics": [],
       "rate_signal": "pending",
       "rate_signal_label": "発表待ち"
@@ -5710,6 +4373,32 @@
       "note": "通常は3・6・9・12月の第3金曜引け後。祝日等で変更される場合は公式日程を優先。"
     },
     {
+      "id": "28c93997cbb48b74",
+      "name": "JOLTS 求人件数",
+      "date": "2027-03-30",
+      "time": "23:00",
+      "importance": 3,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "求人件数が予想より多い",
+      "down": "求人件数が予想より少ない",
+      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
+      "metrics": [
+        {
+          "label": "JOLTS求人件数",
+          "unit": "M",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
       "id": "ffd0cdd8370553b4",
       "name": "四半期末リバランス警戒",
       "date": "2027-03-31",
@@ -5727,6 +4416,94 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
+      "id": "f044a474caa4e8c3",
+      "name": "米雇用統計",
+      "date": "2027-04-02",
+      "time": "21:30",
+      "importance": 5,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "雇用者数・平均時給が強く、失業率が低下",
+      "down": "雇用・賃金が鈍化し、失業率が上昇",
+      "impact": "平均時給の上振れは長期金利上昇要因。",
+      "metrics": [
+        {
+          "label": "非農業部門雇用者数",
+          "unit": "K",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "平均時給 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "失業率",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "a620a316ca8120b5",
+      "name": "米雇用統計",
+      "date": "2027-04-06",
+      "time": "23:00",
+      "importance": 5,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "雇用者数・平均時給が強く、失業率が低下",
+      "down": "雇用・賃金が鈍化し、失業率が上昇",
+      "impact": "平均時給の上振れは長期金利上昇要因。",
+      "metrics": [
+        {
+          "label": "非農業部門雇用者数",
+          "unit": "K",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "平均時給 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "失業率",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
       "id": "9a12765d3a7f39c0",
       "name": "マイナーSQ",
       "date": "2027-04-09",
@@ -5738,6 +4515,92 @@
       "up": "先物・オプションの清算に伴う買い需要が強く出る",
       "down": "清算に伴う売り需要やポジション解消が強く出る",
       "impact": "方向性を決めるイベントというより、寄り付き前後の需給・裁定取引で日経平均や大型株の値動きが大きくなることがある。",
+      "metrics": [],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "e0d21365ada46887",
+      "name": "米CPI・コアCPI",
+      "date": "2027-04-13",
+      "time": "21:30",
+      "importance": 5,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "特にコアCPI前月比が予想を上回る",
+      "down": "コアCPIが予想を下回る",
+      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
+      "metrics": [
+        {
+          "label": "コアCPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "CPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "c5352116ce4a1c00",
+      "name": "米PPI",
+      "date": "2027-04-14",
+      "time": "21:30",
+      "importance": 4,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "PPI・コアPPIが予想を上回る",
+      "down": "PPIが予想を下回る",
+      "impact": "CPI/PCEに先行して金利が反応することがある。",
+      "metrics": [
+        {
+          "label": "PPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "コアPPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "3a061edf731d58ad",
+      "name": "輸出入物価指数",
+      "date": "2027-04-16",
+      "time": "21:30",
+      "importance": 3,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "強い結果は金利上昇要因",
+      "down": "弱い結果は金利低下要因",
+      "impact": "米長期金利の変化を確認。",
       "metrics": [],
       "rate_signal": "pending",
       "rate_signal_label": "発表待ち"
@@ -5776,6 +4639,92 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
+      "id": "9de581c7bd90ac39",
+      "name": "JOLTS 求人件数",
+      "date": "2027-05-04",
+      "time": "23:00",
+      "importance": 3,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "求人件数が予想より多い",
+      "down": "求人件数が予想より少ない",
+      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
+      "metrics": [
+        {
+          "label": "JOLTS求人件数",
+          "unit": "M",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "9a674649864c6772",
+      "name": "生産性・単位労働コスト",
+      "date": "2027-05-06",
+      "time": "21:30",
+      "importance": 3,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "強い結果は金利上昇要因",
+      "down": "弱い結果は金利低下要因",
+      "impact": "米長期金利の変化を確認。",
+      "metrics": [],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "02f44d9846f11c59",
+      "name": "米雇用統計",
+      "date": "2027-05-07",
+      "time": "21:30",
+      "importance": 5,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "雇用者数・平均時給が強く、失業率が低下",
+      "down": "雇用・賃金が鈍化し、失業率が上昇",
+      "impact": "平均時給の上振れは長期金利上昇要因。",
+      "metrics": [
+        {
+          "label": "非農業部門雇用者数",
+          "unit": "K",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "平均時給 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "失業率",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
       "id": "7b85b04c71eab341",
       "name": "MSCI指数レビュー結果発表",
       "date": "2027-05-10",
@@ -5792,6 +4741,76 @@
       "rate_signal_label": "発表待ち"
     },
     {
+      "id": "36e88aca529ef24f",
+      "name": "米CPI・コアCPI",
+      "date": "2027-05-12",
+      "time": "21:30",
+      "importance": 5,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "特にコアCPI前月比が予想を上回る",
+      "down": "コアCPIが予想を下回る",
+      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
+      "metrics": [
+        {
+          "label": "コアCPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "CPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "f52d587b923d767a",
+      "name": "米PPI",
+      "date": "2027-05-13",
+      "time": "21:30",
+      "importance": 4,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "PPI・コアPPIが予想を上回る",
+      "down": "PPIが予想を下回る",
+      "impact": "CPI/PCEに先行して金利が反応することがある。",
+      "metrics": [
+        {
+          "label": "PPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "コアPPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
       "id": "bf177bfa581c8138",
       "name": "マイナーSQ",
       "date": "2027-05-14",
@@ -5803,6 +4822,22 @@
       "up": "先物・オプションの清算に伴う買い需要が強く出る",
       "down": "清算に伴う売り需要やポジション解消が強く出る",
       "impact": "方向性を決めるイベントというより、寄り付き前後の需給・裁定取引で日経平均や大型株の値動きが大きくなることがある。",
+      "metrics": [],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "284f41fe881d2341",
+      "name": "輸出入物価指数",
+      "date": "2027-05-14",
+      "time": "21:30",
+      "importance": 3,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "強い結果は金利上昇要因",
+      "down": "弱い結果は金利低下要因",
+      "impact": "米長期金利の変化を確認。",
       "metrics": [],
       "rate_signal": "pending",
       "rate_signal_label": "発表待ち"
@@ -5841,6 +4876,127 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
+      "id": "fd24f60331c5233d",
+      "name": "JOLTS 求人件数",
+      "date": "2027-06-02",
+      "time": "23:00",
+      "importance": 3,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "求人件数が予想より多い",
+      "down": "求人件数が予想より少ない",
+      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
+      "metrics": [
+        {
+          "label": "JOLTS求人件数",
+          "unit": "M",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "d37671e7beedab75",
+      "name": "生産性・単位労働コスト",
+      "date": "2027-06-03",
+      "time": "21:30",
+      "importance": 3,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "強い結果は金利上昇要因",
+      "down": "弱い結果は金利低下要因",
+      "impact": "米長期金利の変化を確認。",
+      "metrics": [],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "c39bd8ced070cf19",
+      "name": "米雇用統計",
+      "date": "2027-06-04",
+      "time": "21:30",
+      "importance": 5,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "雇用者数・平均時給が強く、失業率が低下",
+      "down": "雇用・賃金が鈍化し、失業率が上昇",
+      "impact": "平均時給の上振れは長期金利上昇要因。",
+      "metrics": [
+        {
+          "label": "非農業部門雇用者数",
+          "unit": "K",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "平均時給 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "失業率",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "1e618392edcd40da",
+      "name": "米CPI・コアCPI",
+      "date": "2027-06-10",
+      "time": "21:30",
+      "importance": 5,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "特にコアCPI前月比が予想を上回る",
+      "down": "コアCPIが予想を下回る",
+      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
+      "metrics": [
+        {
+          "label": "コアCPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "CPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
       "id": "4f99327c183e8bab",
       "name": "メジャーSQ",
       "date": "2027-06-11",
@@ -5852,6 +5008,57 @@
       "up": "先物・オプションの清算に伴う買い需要が強く出る",
       "down": "清算に伴う売り需要やポジション解消が強く出る",
       "impact": "方向性を決めるイベントというより、寄り付き前後の需給・裁定取引で日経平均や大型株の値動きが大きくなることがある。",
+      "metrics": [],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "969d8ff941e040e5",
+      "name": "米PPI",
+      "date": "2027-06-11",
+      "time": "21:30",
+      "importance": 4,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "PPI・コアPPIが予想を上回る",
+      "down": "PPIが予想を下回る",
+      "impact": "CPI/PCEに先行して金利が反応することがある。",
+      "metrics": [
+        {
+          "label": "PPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "コアPPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "f0fa42719ce822e5",
+      "name": "輸出入物価指数",
+      "date": "2027-06-16",
+      "time": "21:30",
+      "importance": 3,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "強い結果は金利上昇要因",
+      "down": "弱い結果は金利低下要因",
+      "impact": "米長期金利の変化を確認。",
       "metrics": [],
       "rate_signal": "pending",
       "rate_signal_label": "発表待ち"
@@ -5874,6 +5081,32 @@
       "note": "通常は3・6・9・12月の第3金曜引け後。祝日等で変更される場合は公式日程を優先。"
     },
     {
+      "id": "07128bd572cec2df",
+      "name": "JOLTS 求人件数",
+      "date": "2027-06-29",
+      "time": "23:00",
+      "importance": 3,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "求人件数が予想より多い",
+      "down": "求人件数が予想より少ない",
+      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
+      "metrics": [
+        {
+          "label": "JOLTS求人件数",
+          "unit": "M",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
       "id": "fb3932fcd16c8640",
       "name": "四半期末リバランス警戒",
       "date": "2027-06-30",
@@ -5891,6 +5124,50 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
+      "id": "4d660fe70e9847cb",
+      "name": "米雇用統計",
+      "date": "2027-07-02",
+      "time": "21:30",
+      "importance": 5,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "雇用者数・平均時給が強く、失業率が低下",
+      "down": "雇用・賃金が鈍化し、失業率が上昇",
+      "impact": "平均時給の上振れは長期金利上昇要因。",
+      "metrics": [
+        {
+          "label": "非農業部門雇用者数",
+          "unit": "K",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "平均時給 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "失業率",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
       "id": "a43752b978922141",
       "name": "マイナーSQ",
       "date": "2027-07-09",
@@ -5902,6 +5179,92 @@
       "up": "先物・オプションの清算に伴う買い需要が強く出る",
       "down": "清算に伴う売り需要やポジション解消が強く出る",
       "impact": "方向性を決めるイベントというより、寄り付き前後の需給・裁定取引で日経平均や大型株の値動きが大きくなることがある。",
+      "metrics": [],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "d0c1c834c738f27e",
+      "name": "米CPI・コアCPI",
+      "date": "2027-07-14",
+      "time": "21:30",
+      "importance": 5,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "特にコアCPI前月比が予想を上回る",
+      "down": "コアCPIが予想を下回る",
+      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
+      "metrics": [
+        {
+          "label": "コアCPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "CPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "760bb9de652e594b",
+      "name": "米PPI",
+      "date": "2027-07-15",
+      "time": "21:30",
+      "importance": 4,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "PPI・コアPPIが予想を上回る",
+      "down": "PPIが予想を下回る",
+      "impact": "CPI/PCEに先行して金利が反応することがある。",
+      "metrics": [
+        {
+          "label": "PPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "コアPPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "31fbf2f090d773dc",
+      "name": "輸出入物価指数",
+      "date": "2027-07-16",
+      "time": "21:30",
+      "importance": 3,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "強い結果は金利上昇要因",
+      "down": "弱い結果は金利低下要因",
+      "impact": "米長期金利の変化を確認。",
       "metrics": [],
       "rate_signal": "pending",
       "rate_signal_label": "発表待ち"
@@ -5940,6 +5303,162 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
+      "id": "e12a3e25db8da5a0",
+      "name": "JOLTS 求人件数",
+      "date": "2027-08-03",
+      "time": "23:00",
+      "importance": 3,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "求人件数が予想より多い",
+      "down": "求人件数が予想より少ない",
+      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
+      "metrics": [
+        {
+          "label": "JOLTS求人件数",
+          "unit": "M",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "179a8d8ffeb45bb8",
+      "name": "生産性・単位労働コスト",
+      "date": "2027-08-05",
+      "time": "21:30",
+      "importance": 3,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "強い結果は金利上昇要因",
+      "down": "弱い結果は金利低下要因",
+      "impact": "米長期金利の変化を確認。",
+      "metrics": [],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "cd336642cccccef6",
+      "name": "米雇用統計",
+      "date": "2027-08-06",
+      "time": "21:30",
+      "importance": 5,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "雇用者数・平均時給が強く、失業率が低下",
+      "down": "雇用・賃金が鈍化し、失業率が上昇",
+      "impact": "平均時給の上振れは長期金利上昇要因。",
+      "metrics": [
+        {
+          "label": "非農業部門雇用者数",
+          "unit": "K",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "平均時給 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "失業率",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "54148d2f870e9ed7",
+      "name": "米PPI",
+      "date": "2027-08-10",
+      "time": "21:30",
+      "importance": 4,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "PPI・コアPPIが予想を上回る",
+      "down": "PPIが予想を下回る",
+      "impact": "CPI/PCEに先行して金利が反応することがある。",
+      "metrics": [
+        {
+          "label": "PPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "コアPPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "e5af5f68c2655c46",
+      "name": "米CPI・コアCPI",
+      "date": "2027-08-11",
+      "time": "21:30",
+      "importance": 5,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "特にコアCPI前月比が予想を上回る",
+      "down": "コアCPIが予想を下回る",
+      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
+      "metrics": [
+        {
+          "label": "コアCPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "CPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
       "id": "bf1e883fea66eccd",
       "name": "MSCI指数レビュー結果発表",
       "date": "2027-08-12",
@@ -5967,6 +5486,22 @@
       "up": "先物・オプションの清算に伴う買い需要が強く出る",
       "down": "清算に伴う売り需要やポジション解消が強く出る",
       "impact": "方向性を決めるイベントというより、寄り付き前後の需給・裁定取引で日経平均や大型株の値動きが大きくなることがある。",
+      "metrics": [],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "a40966d1ab39556c",
+      "name": "輸出入物価指数",
+      "date": "2027-08-13",
+      "time": "21:30",
+      "importance": 3,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "強い結果は金利上昇要因",
+      "down": "弱い結果は金利低下要因",
+      "impact": "米長期金利の変化を確認。",
       "metrics": [],
       "rate_signal": "pending",
       "rate_signal_label": "発表待ち"
@@ -6005,6 +5540,92 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
+      "id": "515dea4dfdce8aaf",
+      "name": "JOLTS 求人件数",
+      "date": "2027-08-31",
+      "time": "23:00",
+      "importance": 3,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "求人件数が予想より多い",
+      "down": "求人件数が予想より少ない",
+      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
+      "metrics": [
+        {
+          "label": "JOLTS求人件数",
+          "unit": "M",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "860fb8bbcc430f1e",
+      "name": "生産性・単位労働コスト",
+      "date": "2027-09-02",
+      "time": "21:30",
+      "importance": 3,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "強い結果は金利上昇要因",
+      "down": "弱い結果は金利低下要因",
+      "impact": "米長期金利の変化を確認。",
+      "metrics": [],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "2cbccec333157ccf",
+      "name": "米雇用統計",
+      "date": "2027-09-03",
+      "time": "21:30",
+      "importance": 5,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "雇用者数・平均時給が強く、失業率が低下",
+      "down": "雇用・賃金が鈍化し、失業率が上昇",
+      "impact": "平均時給の上振れは長期金利上昇要因。",
+      "metrics": [
+        {
+          "label": "非農業部門雇用者数",
+          "unit": "K",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "平均時給 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "失業率",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
       "id": "eba9ffe67a093876",
       "name": "メジャーSQ",
       "date": "2027-09-10",
@@ -6017,6 +5638,76 @@
       "down": "清算に伴う売り需要やポジション解消が強く出る",
       "impact": "方向性を決めるイベントというより、寄り付き前後の需給・裁定取引で日経平均や大型株の値動きが大きくなることがある。",
       "metrics": [],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "6e0d2422aa02da84",
+      "name": "米PPI",
+      "date": "2027-09-10",
+      "time": "21:30",
+      "importance": 4,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "PPI・コアPPIが予想を上回る",
+      "down": "PPIが予想を下回る",
+      "impact": "CPI/PCEに先行して金利が反応することがある。",
+      "metrics": [
+        {
+          "label": "PPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "コアPPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "ce0f76ef2aa8bf62",
+      "name": "米CPI・コアCPI",
+      "date": "2027-09-14",
+      "time": "21:30",
+      "importance": 5,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "特にコアCPI前月比が予想を上回る",
+      "down": "コアCPIが予想を下回る",
+      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
+      "metrics": [
+        {
+          "label": "コアCPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "CPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
       "rate_signal": "pending",
       "rate_signal_label": "発表待ち"
     },
@@ -6038,6 +5729,22 @@
       "note": "通常は3・6・9・12月の第3金曜引け後。祝日等で変更される場合は公式日程を優先。"
     },
     {
+      "id": "66badec403ae4eee",
+      "name": "輸出入物価指数",
+      "date": "2027-09-17",
+      "time": "21:30",
+      "importance": 3,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "強い結果は金利上昇要因",
+      "down": "弱い結果は金利低下要因",
+      "impact": "米長期金利の変化を確認。",
+      "metrics": [],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
       "id": "7f9609a43d95acbe",
       "name": "四半期末リバランス警戒",
       "date": "2027-09-30",
@@ -6055,6 +5762,32 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
+      "id": "c6272025b063f6ac",
+      "name": "JOLTS 求人件数",
+      "date": "2027-10-05",
+      "time": "23:00",
+      "importance": 3,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "求人件数が予想より多い",
+      "down": "求人件数が予想より少ない",
+      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
+      "metrics": [
+        {
+          "label": "JOLTS求人件数",
+          "unit": "M",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
       "id": "0909160e44659bfe",
       "name": "マイナーSQ",
       "date": "2027-10-08",
@@ -6066,6 +5799,136 @@
       "up": "先物・オプションの清算に伴う買い需要が強く出る",
       "down": "清算に伴う売り需要やポジション解消が強く出る",
       "impact": "方向性を決めるイベントというより、寄り付き前後の需給・裁定取引で日経平均や大型株の値動きが大きくなることがある。",
+      "metrics": [],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "7d54a465b13e6975",
+      "name": "米雇用統計",
+      "date": "2027-10-08",
+      "time": "21:30",
+      "importance": 5,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "雇用者数・平均時給が強く、失業率が低下",
+      "down": "雇用・賃金が鈍化し、失業率が上昇",
+      "impact": "平均時給の上振れは長期金利上昇要因。",
+      "metrics": [
+        {
+          "label": "非農業部門雇用者数",
+          "unit": "K",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "平均時給 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "失業率",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "64f00fc5e3811ecb",
+      "name": "米CPI・コアCPI",
+      "date": "2027-10-14",
+      "time": "21:30",
+      "importance": 5,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "特にコアCPI前月比が予想を上回る",
+      "down": "コアCPIが予想を下回る",
+      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
+      "metrics": [
+        {
+          "label": "コアCPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "CPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "8c0ce9a9af1dbeb1",
+      "name": "米PPI",
+      "date": "2027-10-15",
+      "time": "21:30",
+      "importance": 4,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "PPI・コアPPIが予想を上回る",
+      "down": "PPIが予想を下回る",
+      "impact": "CPI/PCEに先行して金利が反応することがある。",
+      "metrics": [
+        {
+          "label": "PPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "コアPPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "cbd0ca44c87fd0b1",
+      "name": "輸出入物価指数",
+      "date": "2027-10-19",
+      "time": "21:30",
+      "importance": 3,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "強い結果は金利上昇要因",
+      "down": "弱い結果は金利低下要因",
+      "impact": "米長期金利の変化を確認。",
       "metrics": [],
       "rate_signal": "pending",
       "rate_signal_label": "発表待ち"
@@ -6104,6 +5967,127 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
+      "id": "18990299650680b4",
+      "name": "JOLTS 求人件数",
+      "date": "2027-11-02",
+      "time": "23:00",
+      "importance": 3,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "求人件数が予想より多い",
+      "down": "求人件数が予想より少ない",
+      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
+      "metrics": [
+        {
+          "label": "JOLTS求人件数",
+          "unit": "M",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "1d4d087a51812198",
+      "name": "生産性・単位労働コスト",
+      "date": "2027-11-04",
+      "time": "21:30",
+      "importance": 3,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "強い結果は金利上昇要因",
+      "down": "弱い結果は金利低下要因",
+      "impact": "米長期金利の変化を確認。",
+      "metrics": [],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "3ee55f7123c2cfec",
+      "name": "米雇用統計",
+      "date": "2027-11-05",
+      "time": "21:30",
+      "importance": 5,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "雇用者数・平均時給が強く、失業率が低下",
+      "down": "雇用・賃金が鈍化し、失業率が上昇",
+      "impact": "平均時給の上振れは長期金利上昇要因。",
+      "metrics": [
+        {
+          "label": "非農業部門雇用者数",
+          "unit": "K",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "平均時給 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "失業率",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "88e06c47cbee5e80",
+      "name": "米CPI・コアCPI",
+      "date": "2027-11-10",
+      "time": "22:30",
+      "importance": 5,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "特にコアCPI前月比が予想を上回る",
+      "down": "コアCPIが予想を下回る",
+      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
+      "metrics": [
+        {
+          "label": "コアCPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "CPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
       "id": "d7cfdfd194bd1daa",
       "name": "MSCI指数レビュー結果発表",
       "date": "2027-11-11",
@@ -6131,6 +6115,57 @@
       "up": "先物・オプションの清算に伴う買い需要が強く出る",
       "down": "清算に伴う売り需要やポジション解消が強く出る",
       "impact": "方向性を決めるイベントというより、寄り付き前後の需給・裁定取引で日経平均や大型株の値動きが大きくなることがある。",
+      "metrics": [],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "cea28ceb27dae6e1",
+      "name": "米PPI",
+      "date": "2027-11-12",
+      "time": "22:30",
+      "importance": 4,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "PPI・コアPPIが予想を上回る",
+      "down": "PPIが予想を下回る",
+      "impact": "CPI/PCEに先行して金利が反応することがある。",
+      "metrics": [
+        {
+          "label": "PPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "コアPPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "2af26c3627d66098",
+      "name": "輸出入物価指数",
+      "date": "2027-11-16",
+      "time": "22:30",
+      "importance": 3,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "強い結果は金利上昇要因",
+      "down": "弱い結果は金利低下要因",
+      "impact": "米長期金利の変化を確認。",
       "metrics": [],
       "rate_signal": "pending",
       "rate_signal_label": "発表待ち"
@@ -6169,6 +6204,92 @@
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
+      "id": "fa13296c78673378",
+      "name": "JOLTS 求人件数",
+      "date": "2027-12-02",
+      "time": "00:00",
+      "importance": 3,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "求人件数が予想より多い",
+      "down": "求人件数が予想より少ない",
+      "impact": "求人増は賃金インフレ懸念→金利上昇要因。",
+      "metrics": [
+        {
+          "label": "JOLTS求人件数",
+          "unit": "M",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "51b5d72471ec732a",
+      "name": "米雇用統計",
+      "date": "2027-12-03",
+      "time": "22:30",
+      "importance": 5,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "雇用者数・平均時給が強く、失業率が低下",
+      "down": "雇用・賃金が鈍化し、失業率が上昇",
+      "impact": "平均時給の上振れは長期金利上昇要因。",
+      "metrics": [
+        {
+          "label": "非農業部門雇用者数",
+          "unit": "K",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "平均時給 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "失業率",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "c40e35f0f1e0204d",
+      "name": "生産性・単位労働コスト",
+      "date": "2027-12-07",
+      "time": "22:30",
+      "importance": 3,
+      "category": "雇用",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "強い結果は金利上昇要因",
+      "down": "弱い結果は金利低下要因",
+      "impact": "米長期金利の変化を確認。",
+      "metrics": [],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
       "id": "b5e5b2001892a78d",
       "name": "メジャーSQ",
       "date": "2027-12-10",
@@ -6180,6 +6301,92 @@
       "up": "先物・オプションの清算に伴う買い需要が強く出る",
       "down": "清算に伴う売り需要やポジション解消が強く出る",
       "impact": "方向性を決めるイベントというより、寄り付き前後の需給・裁定取引で日経平均や大型株の値動きが大きくなることがある。",
+      "metrics": [],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "0a2e985e06d883a8",
+      "name": "米CPI・コアCPI",
+      "date": "2027-12-10",
+      "time": "22:30",
+      "importance": 5,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "特にコアCPI前月比が予想を上回る",
+      "down": "コアCPIが予想を下回る",
+      "impact": "上振れは米長期金利上昇→SBG・NASDAQ・高PER半導体に逆風。",
+      "metrics": [
+        {
+          "label": "コアCPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "CPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "ca51b5fb93c6445f",
+      "name": "米PPI",
+      "date": "2027-12-15",
+      "time": "22:30",
+      "importance": 4,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "PPI・コアPPIが予想を上回る",
+      "down": "PPIが予想を下回る",
+      "impact": "CPI/PCEに先行して金利が反応することがある。",
+      "metrics": [
+        {
+          "label": "PPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        },
+        {
+          "label": "コアPPI 前月比",
+          "unit": "%",
+          "previous": "",
+          "forecast": "",
+          "actual": "",
+          "actual_first_seen": "",
+          "source": ""
+        }
+      ],
+      "rate_signal": "pending",
+      "rate_signal_label": "発表待ち"
+    },
+    {
+      "id": "73b26328dbab38c6",
+      "name": "輸出入物価指数",
+      "date": "2027-12-16",
+      "time": "22:30",
+      "importance": 3,
+      "category": "インフレ",
+      "source": "BLS",
+      "url": "https://www.bls.gov/schedule/news_release/bls.ics",
+      "up": "強い結果は金利上昇要因",
+      "down": "弱い結果は金利低下要因",
+      "impact": "米長期金利の変化を確認。",
       "metrics": [],
       "rate_signal": "pending",
       "rate_signal_label": "発表待ち"
@@ -6300,7 +6507,7 @@
     }
   ],
   "errors": [
-    "TradingEconomics: 410 Client Error: Gone for url: https://api.tradingeconomics.com/calendar/country/united%20states/2026-06-30/2027-02-10?c=guest%3Aguest&f=json"
+    "TradingEconomics: 410 Client Error: Gone for url: https://api.tradingeconomics.com/calendar/country/united%20states/2026-07-01/2027-02-11?c=guest%3Aguest&f=json"
   ],
   "data_sources": {
     "schedule": [
