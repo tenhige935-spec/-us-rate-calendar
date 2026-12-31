@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T01:53:42.978216+00:00",
+  "updated_at": "2026-12-31T01:44:01.265982+00:00",
   "events": [
     {
       "id": "6b302166b726e858",
@@ -3721,8 +3721,8 @@
       "down": "株式比率調整・利益確定・指数連動売りが優勢になる",
       "impact": "方向は事前に固定できないが、月末・四半期末は機関投資家の資産配分調整で大引け付近の値動きが拡大することがある。",
       "metrics": [],
-      "rate_signal": "pending",
-      "rate_signal_label": "発表待ち",
+      "rate_signal": "missing",
+      "rate_signal_label": "結果未取得",
       "note": "祝日・休場で実際の最終取引日が前倒しされる場合あり。"
     },
     {
@@ -3741,11 +3741,11 @@
         {
           "label": "JOLTS求人件数",
           "unit": "M",
-          "previous": "",
-          "forecast": "",
+          "previous": "7.74M",
+          "forecast": "7.75M",
           "actual": "",
           "actual_first_seen": "",
-          "source": ""
+          "source": "公開経済カレンダー（補助）"
         }
       ],
       "rate_signal": "pending",
@@ -3946,11 +3946,11 @@
         {
           "label": "JOLTS求人件数",
           "unit": "M",
-          "previous": "",
-          "forecast": "",
+          "previous": "7.74M",
+          "forecast": "7.75M",
           "actual": "",
           "actual_first_seen": "",
-          "source": ""
+          "source": "公開経済カレンダー（補助）"
         }
       ],
       "rate_signal": "pending",
@@ -4243,11 +4243,11 @@
         {
           "label": "JOLTS求人件数",
           "unit": "M",
-          "previous": "",
-          "forecast": "",
+          "previous": "7.74M",
+          "forecast": "7.75M",
           "actual": "",
           "actual_first_seen": "",
-          "source": ""
+          "source": "公開経済カレンダー（補助）"
         }
       ],
       "rate_signal": "pending",
@@ -4388,11 +4388,11 @@
         {
           "label": "JOLTS求人件数",
           "unit": "M",
-          "previous": "",
-          "forecast": "",
+          "previous": "7.74M",
+          "forecast": "7.75M",
           "actual": "",
           "actual_first_seen": "",
-          "source": ""
+          "source": "公開経済カレンダー（補助）"
         }
       ],
       "rate_signal": "pending",
@@ -4654,11 +4654,11 @@
         {
           "label": "JOLTS求人件数",
           "unit": "M",
-          "previous": "",
-          "forecast": "",
+          "previous": "7.74M",
+          "forecast": "7.75M",
           "actual": "",
           "actual_first_seen": "",
-          "source": ""
+          "source": "公開経済カレンダー（補助）"
         }
       ],
       "rate_signal": "pending",
@@ -4891,11 +4891,11 @@
         {
           "label": "JOLTS求人件数",
           "unit": "M",
-          "previous": "",
-          "forecast": "",
+          "previous": "7.74M",
+          "forecast": "7.75M",
           "actual": "",
           "actual_first_seen": "",
-          "source": ""
+          "source": "公開経済カレンダー（補助）"
         }
       ],
       "rate_signal": "pending",
@@ -5096,11 +5096,11 @@
         {
           "label": "JOLTS求人件数",
           "unit": "M",
-          "previous": "",
-          "forecast": "",
+          "previous": "7.74M",
+          "forecast": "7.75M",
           "actual": "",
           "actual_first_seen": "",
-          "source": ""
+          "source": "公開経済カレンダー（補助）"
         }
       ],
       "rate_signal": "pending",
@@ -5318,11 +5318,11 @@
         {
           "label": "JOLTS求人件数",
           "unit": "M",
-          "previous": "",
-          "forecast": "",
+          "previous": "7.74M",
+          "forecast": "7.75M",
           "actual": "",
           "actual_first_seen": "",
-          "source": ""
+          "source": "公開経済カレンダー（補助）"
         }
       ],
       "rate_signal": "pending",
@@ -5555,11 +5555,11 @@
         {
           "label": "JOLTS求人件数",
           "unit": "M",
-          "previous": "",
-          "forecast": "",
+          "previous": "7.74M",
+          "forecast": "7.75M",
           "actual": "",
           "actual_first_seen": "",
-          "source": ""
+          "source": "公開経済カレンダー（補助）"
         }
       ],
       "rate_signal": "pending",
@@ -5777,11 +5777,11 @@
         {
           "label": "JOLTS求人件数",
           "unit": "M",
-          "previous": "",
-          "forecast": "",
+          "previous": "7.74M",
+          "forecast": "7.75M",
           "actual": "",
           "actual_first_seen": "",
-          "source": ""
+          "source": "公開経済カレンダー（補助）"
         }
       ],
       "rate_signal": "pending",
@@ -5982,11 +5982,11 @@
         {
           "label": "JOLTS求人件数",
           "unit": "M",
-          "previous": "",
-          "forecast": "",
+          "previous": "7.74M",
+          "forecast": "7.75M",
           "actual": "",
           "actual_first_seen": "",
-          "source": ""
+          "source": "公開経済カレンダー（補助）"
         }
       ],
       "rate_signal": "pending",
@@ -6219,11 +6219,11 @@
         {
           "label": "JOLTS求人件数",
           "unit": "M",
-          "previous": "",
-          "forecast": "",
+          "previous": "7.74M",
+          "forecast": "7.75M",
           "actual": "",
           "actual_first_seen": "",
-          "source": ""
+          "source": "公開経済カレンダー（補助）"
         }
       ],
       "rate_signal": "pending",
@@ -6507,7 +6507,7 @@
     }
   ],
   "errors": [
-    "TradingEconomics: 410 Client Error: Gone for url: https://api.tradingeconomics.com/calendar/country/united%20states/2026-07-02/2027-02-12?c=guest%3Aguest&f=json"
+    "TradingEconomics: 410 Client Error: Gone for url: https://api.tradingeconomics.com/calendar/country/united%20states/2026-07-03/2027-02-13?c=guest%3Aguest&f=json"
   ],
   "data_sources": {
     "schedule": [
